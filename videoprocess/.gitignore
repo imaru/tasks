@@ -1,0 +1,6 @@
+.venv/
+*.pt
+*.mp4
+positions.csv
+results/
+calib.png
