@@ -99,7 +99,7 @@ def main():
     ap.add_argument("--overlay", help="確認用の描画付き動画 (mp4) を出力")
     args = ap.parse_args()
 
-    with open(args.calib) as f:
+    with open(args.calib, encoding="utf-8") as f:
         calib = json.load(f)
     H = np.array(calib["homography_img_to_world"], np.float64)
     H_inv = np.linalg.inv(H)

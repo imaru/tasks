@@ -118,7 +118,7 @@ def main():
         "corner_order": CORNER_NAMES,
         "homography_img_to_world": H.tolist(),
     }
-    with open(args.out, "w") as f:
+    with open(args.out, "w", encoding="utf-8") as f:
         json.dump(calib, f, ensure_ascii=False, indent=2)
 
     check = draw_grid(bg, np.linalg.inv(H), s)

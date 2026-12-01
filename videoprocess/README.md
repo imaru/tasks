@@ -16,6 +16,8 @@ analyze.R … 欠損補間・平滑化 → 滞在時間グリッド、軌跡、�
 
 ## セットアップ (初回のみ)
 
+Windows の場合は [README_Windows.md](README_Windows.md) を参照。
+
 ```bash
 cd videoprocess
 python3 -m venv .venv
